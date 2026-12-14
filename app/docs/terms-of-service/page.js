@@ -9,7 +9,7 @@ export default function TermsOfServicePage() {
       <article className="policy-card">
         <p className="policy-kicker">Big Eyes</p>
         <h1 className="policy-title">Terms of Service</h1>
-        <p className="policy-date">Effective Date: March 16, 2026</p>
+        <p className="policy-date">Effective Date: December 15, 2026</p>
 
         <section>
           <h2>1. Acceptance of Terms</h2>
@@ -26,8 +26,9 @@ export default function TermsOfServicePage() {
           <p>
             Big Eyes provides real-time cryptocurrency candlestick data visualized
             in the format of baccarat road maps. The App supports BTC/USD, ETH/USD,
-            SOL/USD, and XRP/USD across multiple timeframes (5m, 15m, 1h, 4h, 1d).
-            Users may configure push notifications based on pattern detection.
+            SOL/USD, XRP/USD, DOGE/USD, and BNB/USD across multiple timeframes (5m,
+            15m, 1h, 4h, 1d). Users may configure push notifications based on pattern
+            detection.
           </p>
           <p>
             Market data is sourced from Binance and is provided for informational
@@ -45,18 +46,19 @@ export default function TermsOfServicePage() {
             </li>
             <li>
               <strong>Pro:</strong> Allows configuration of up to 10 notification
-              alert patterns. Billed monthly or annually via the Apple App Store.
+              alert patterns. Billed monthly or annually via the Apple App Store or
+              Google Play.
             </li>
           </ul>
           <p>
             Subscriptions are automatically renewed unless cancelled at least 24
             hours before the end of the current billing period. You may manage or
-            cancel your subscription at any time through your Apple App Store
-            account settings.
+            cancel your subscription at any time through your Apple App Store or
+            Google Play account settings, depending on where you purchased it.
           </p>
           <p>
-            All subscription payments are processed by Apple Inc. We do not collect
-            or store your payment information.
+            All subscription payments are processed by Apple Inc. or Google LLC. We
+            do not collect or store your payment information.
           </p>
         </section>
 

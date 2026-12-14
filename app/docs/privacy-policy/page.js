@@ -9,15 +9,15 @@ export default function PrivacyPolicyPage() {
       <article className="policy-card">
         <p className="policy-kicker">BigEyes</p>
         <h1 className="policy-title">Privacy Policy</h1>
-        <p className="policy-date">Effective Date: March 16, 2026</p>
+        <p className="policy-date">Effective Date: December 15, 2026</p>
 
         <section>
           <h2>1. Overview</h2>
           <p>
             Big Eyes (&quot;App&quot;, &quot;we&quot;, &quot;our&quot;) is a cryptocurrency pattern analysis
-            application that visualizes BTC, ETH, SOL, and XRP candlestick data as
-            baccarat-style road maps. This Privacy Policy explains what data we collect,
-            how we use it, and your rights regarding that data.
+            application that visualizes BTC, ETH, SOL, XRP, DOGE, and BNB candlestick
+            data as baccarat-style road maps. This Privacy Policy explains what data we
+            collect, how we use it, and your rights regarding that data.
           </p>
         </section>
 
@@ -28,9 +28,9 @@ export default function PrivacyPolicyPage() {
           </p>
           <ul>
             <li>
-              <strong>Device ID:</strong> A unique identifier assigned to your device,
-              used to associate your subscription and notification preferences without
-              requiring account registration.
+              <strong>Device ID and User ID:</strong> Random identifiers assigned by our
+              servers, used to associate your subscription and notification preferences
+              without requiring account registration.
             </li>
             <li>
               <strong>FCM Token (Firebase Cloud Messaging Token):</strong> A token
@@ -39,13 +39,23 @@ export default function PrivacyPolicyPage() {
             </li>
             <li>
               <strong>Subscription Information:</strong> Records of your in-app purchase
-              or subscription status as provided through the Apple App Store, including
-              purchase receipt data used to verify and manage your subscription tier.
+              or subscription status as provided through the Apple App Store or Google
+              Play, including transaction IDs or purchase tokens used to verify and
+              manage your subscription tier.
+            </li>
+            <li>
+              <strong>Alert Settings:</strong> The trading pair, timeframe, and pattern
+              you choose for notifications.
+            </li>
+            <li>
+              <strong>Server Logs:</strong> When the App connects to our servers, we
+              record your IP address and basic technical information (app version and
+              build number, device model, and operating system version).
             </li>
           </ul>
           <p>
-            We do not collect your name, email address, or any personally identifiable
-            information. We do not require account registration.
+            We do not collect your name or email address, and we do not require account
+            registration.
           </p>
         </section>
 
@@ -58,6 +68,7 @@ export default function PrivacyPolicyPage() {
             <li>To deliver push notifications based on your selected alert patterns.</li>
             <li>To verify and manage your subscription status (Free or Pro).</li>
             <li>To associate your notification preferences with your device.</li>
+            <li>To operate, secure, and troubleshoot the service.</li>
           </ul>
           <p>
             We do not use your data for advertising, profiling, or any purpose beyond
@@ -82,8 +93,13 @@ export default function PrivacyPolicyPage() {
               Privacy Policy.
             </li>
             <li>
-              <strong>Market Data Providers:</strong> Candlestick market data is sourced 
-              from third-party market data providers. No user data is shared with these 
+              <strong>Google Play (Google LLC):</strong> Subscription purchases and
+              verification on Android are handled by Google in accordance with
+              Google&apos;s Privacy Policy.
+            </li>
+            <li>
+              <strong>Market Data Providers:</strong> Candlestick market data is sourced
+              from third-party market data providers. No user data is shared with these
               providers.
             </li>
           </ul>
