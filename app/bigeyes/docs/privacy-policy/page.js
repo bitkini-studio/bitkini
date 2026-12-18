@@ -9,7 +9,7 @@ export default function PrivacyPolicyPage() {
       <article className="policy-card">
         <p className="policy-kicker">BigEyes</p>
         <h1 className="policy-title">Privacy Policy</h1>
-        <p className="policy-date">Effective Date: December 15, 2026</p>
+        <p className="policy-date">Effective Date: December 19, 2026</p>
 
         <section>
           <h2>1. Overview</h2>
@@ -40,22 +40,30 @@ export default function PrivacyPolicyPage() {
             <li>
               <strong>Subscription Information:</strong> Records of your in-app purchase
               or subscription status as provided through the Apple App Store or Google
-              Play, including transaction IDs or purchase tokens used to verify and
-              manage your subscription tier.
+              Play, including transaction IDs or purchase tokens, subscription status,
+              and expiry date, used to verify and manage your subscription tier.
+            </li>
+            <li>
+              <strong>Device Information:</strong> Your platform (iOS or Android) and
+              the times your device was first registered and last updated.
             </li>
             <li>
               <strong>Alert Settings:</strong> The trading pair, timeframe, and pattern
-              you choose for notifications.
+              you choose for notifications, and the time each alert was last sent.
             </li>
             <li>
               <strong>Server Logs:</strong> When the App connects to our servers, we
               record your IP address and basic technical information (app version and
-              build number, device model, and operating system version).
+              build number, device model, and operating system version). Our logs also
+              include your Device ID and User ID, purchase or subscription identifiers
+              (such as transaction or order IDs and product IDs), and records of
+              notifications sent (including, for failed deliveries, part of the push
+              token).
             </li>
           </ul>
           <p>
-            We do not collect your name or email address, and we do not require account
-            registration.
+            The App does not ask for your name or email address, and we do not require
+            account registration.
           </p>
         </section>
 
@@ -88,6 +96,14 @@ export default function PrivacyPolicyPage() {
               accordance with Google&apos;s Privacy Policy.
             </li>
             <li>
+              <strong>Apple Push Notification service:</strong> Notifications to Apple
+              devices are delivered through Apple.
+            </li>
+            <li>
+              <strong>Vultr:</strong> Hosts our servers, where the data described in
+              this policy is stored.
+            </li>
+            <li>
               <strong>Apple App Store:</strong> Subscription purchases and receipt
               verification are handled by Apple Inc. in accordance with Apple&apos;s
               Privacy Policy.
@@ -104,14 +120,61 @@ export default function PrivacyPolicyPage() {
             </li>
           </ul>
           <p>We do not sell, rent, or trade your data to any third parties.</p>
+
+          <p>
+            <strong>International Data Transfers:</strong> To provide the service, your data is stored and processed outside the
+            Republic of Korea:
+          </p>
+          <ul>
+            <li>
+              <strong>The Constant Company, LLC (Vultr),</strong>{' '}
+              <a href="mailto:privacy@vultr.com">privacy@vultr.com</a>
+              <br />
+              Country: Japan. Data: the information listed in section 2. Purpose: server
+              hosting and data storage. Retention: as described in section 5.
+            </li>
+            <li>
+              <strong>Google LLC (Firebase Cloud Messaging),</strong>{' '}
+              <a href="https://support.google.com/policies/contact/general_privacy_form">
+                privacy contact
+              </a>
+              <br />
+              Country: United States and other countries where Google operates data
+              centers. Data: push token and notification content. Purpose: delivering
+              notifications. Retention: as described in Google&apos;s Privacy Policy.
+            </li>
+            <li>
+              <strong>Apple Inc. (Apple Push Notification service),</strong>{' '}
+              <a href="https://www.apple.com/legal/privacy/contact/">privacy contact</a>
+              <br />
+              Country: United States and other countries where Apple operates data
+              centers. Data: push token and notification content (Apple devices only).
+              Purpose: delivering notifications. Retention: as described in Apple&apos;s
+              Privacy Policy.
+            </li>
+          </ul>
+          <p>
+            Data is transferred over the network when you use the App or when a
+            notification is sent. You can refuse the transfer of notification content
+            by not creating alerts, or by turning them off. To refuse all transfers,
+            stop using the App and request deletion of your data. If you refuse,
+            notifications or the App&apos;s services may not be available to you.
+          </p>
         </section>
 
         <section>
           <h2>5. Data Retention</h2>
           <p>
-            Your Device ID and FCM token are retained for as long as you use the App.
-            If you uninstall the App or request deletion, your data will be removed
-            from our servers within 30 days.
+            We keep your Device ID, User ID, push token, alert settings, and
+            subscription information until you ask us to delete them. Uninstalling the
+            App does not delete this data. If a push token stops working, we remove the
+            token.
+          </p>
+          <p>
+            Server logs, including IP addresses, and database backups are kept for
+            security, troubleshooting, and recovery. Daily database backups and log
+            archives are deleted after about 16 days. Some other logs and backups are
+            kept longer, until they are removed.
           </p>
         </section>
 
@@ -128,8 +191,16 @@ export default function PrivacyPolicyPage() {
           <h2>7. Your Rights</h2>
           <p>
             You have the right to request deletion of your data at any time. To do so,
-            please contact us at the email address below. We will process your request
-            within 30 days.
+            please contact us at the email address below. We may ask for information
+            that helps us find your data, such as your App Store or Google Play order
+            ID. We will process your request within 30 days, including data for other
+            devices linked to the same subscription. Copies in logs and backups may
+            remain for the periods described above.
+          </p>
+          <p>
+            Deleting your data does not cancel your subscription; you can cancel it in
+            the App Store or Google Play. If you restore a purchase later, the data
+            needed for your subscription is stored again.
           </p>
         </section>
 
