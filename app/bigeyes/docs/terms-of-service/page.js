@@ -25,7 +25,7 @@ export default function TermsOfServicePage() {
           <h2>2. Description of Service</h2>
           <p>
             Big Eyes provides real-time cryptocurrency candlestick data visualized
-            in the format of baccarat road maps. The App supports BTC/USD, ETH/USD,
+            as color-coded pattern charts. The App supports BTC/USD, ETH/USD,
             SOL/USD, XRP/USD, DOGE/USD, and BNB/USD across multiple timeframes (5m,
             15m, 1h, 4h, 1d). Users may configure push notifications based on pattern
             detection.

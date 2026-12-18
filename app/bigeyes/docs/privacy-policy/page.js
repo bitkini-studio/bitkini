@@ -16,8 +16,8 @@ export default function PrivacyPolicyPage() {
           <p>
             Big Eyes (&quot;App&quot;, &quot;we&quot;, &quot;our&quot;) is a cryptocurrency pattern analysis
             application that visualizes BTC, ETH, SOL, XRP, DOGE, and BNB candlestick
-            data as baccarat-style road maps. This Privacy Policy explains what data we
-            collect, how we use it, and your rights regarding that data.
+            data as color-coded pattern charts. This Privacy Policy explains what data
+            we collect, how we use it, and your rights regarding that data.
           </p>
         </section>
 
